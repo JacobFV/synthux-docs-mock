@@ -1,0 +1,18 @@
+{
+  "name": "@synthux-services/docs-mock",
+  "version": "0.1.0",
+  "description": "Notion-style docs service for the SynthUX virtual internet",
+  "private": true,
+  "type": "module",
+  "main": "src/server.mjs",
+  "bin": {
+    "docs-mock": "src/server.mjs"
+  },
+  "scripts": {
+    "dev": "node src/server.mjs",
+    "start": "node src/server.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
